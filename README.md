@@ -11,7 +11,7 @@ The BlueSea iOS Adapter for TopOn Mediation, distributed via Swift Package Manag
    ```
    https://github.com/blueseasx/BlueSeaSDK-TopOn-Adapter-Swift-Package
    ```
-3. Select **Exact Version** and enter the encoded version (e.g. `1090101.0.0` for adapter version `1.9.1.1`).
+3. Select **Exact Version** and enter the encoded version (e.g. `1100100.0.0` for adapter version `1.10.1.0`).
 4. Add the `BlueSeaTopOnAdapter` product to your app target.
 5. Enable the `-ObjC` flag in Xcode: click on your project settings, go to **Build Settings**, search for **Other Linker Flags** and add `-ObjC`.
 
@@ -21,7 +21,7 @@ The BlueSea iOS Adapter for TopOn Mediation, distributed via Swift Package Manag
 dependencies: [
     .package(
         url: "https://github.com/blueseasx/BlueSeaSDK-TopOn-Adapter-Swift-Package.git",
-        exact: "1090101.0.0"
+        exact: "1100100.0.0"
     )
 ]
 ```

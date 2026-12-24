@@ -18,7 +18,7 @@ let package = Package(
         // Dependencies declare other packages that this package depends on.
         .package(
             url: "https://github.com/blueseasx/BlueSeaSDK-Swift-Package.git",
-            exact: "1.9.1"
+            exact: "1.10.1"
         ),
         .package(url: "https://github.com/topon-packages/TPNiOS_SPM.git", from: "6.5.86")
     ],
@@ -35,8 +35,8 @@ let package = Package(
             ),
             .binaryTarget(
                 name: "BlueSeaTopOnAdapter",
-                url: "https://sdk.cdn.blueseasx.com/ios/V1.9.1/2026120210/adapter-V1.9.1.1/BlueSeaTopOnAdapter.xcframework.zip",
-                checksum: "00559724b9d82d989c788c024abf9f05cbd54e38bad24ad825bcb3d6b9112234"
+                url: "https://sdk.cdn.blueseasx.com/ios/V1.10.1/adapter-V1.10.1.0/BlueSeaTopOnAdapter.xcframework.zip",
+                checksum: "303722df28541c9f9479f346ce2d0e0b6f5da76583167cc030b5c56a1a3358e4"
             ),
         ]
 )
